@@ -1,0 +1,10 @@
+venv/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.env
+.DS_Store
+
+*.csv
+all_nfl.csv
+eagles_pbp_raw.csv
